@@ -4,7 +4,7 @@
 
 FoodPredict is an interactive machine-learning dashboard that estimates food delivery duration from historical order data. Explore the dataset, benchmark regression models on a shared test split, and try a prediction with order details.
 
-![FoodPredict app interface](screenshots/foodpredict-dashboard.png)
+![FoodPredict model comparison dashboard](screenshots/foodpredict-dashboard.png)
 
 **Made by Adithya R Nath, Dito Dileep and Shreya Medimi**
 
