@@ -4,9 +4,17 @@
 
 FoodPredict is an interactive machine-learning dashboard that estimates food delivery duration from historical order data. Explore the dataset, benchmark regression models on a shared test split, and try a prediction with order details.
 
-![FoodPredict model comparison dashboard](screenshots/foodpredict-dashboard.png)
-
 **Made by Adithya R Nath, Dito Dileep and Shreya Medimi**
+
+## Screenshots
+
+**Dataset overview**
+
+![FoodPredict dataset overview](screenshots/foodpredict-overview.png)
+
+**Model comparison**
+
+![FoodPredict model comparison dashboard](screenshots/foodpredict-dashboard.png)
 
 ## Highlights
 
@@ -51,6 +59,7 @@ The included dataset has 36,467 rows and uses `Time_taken (min)` as its default 
 ├── data/
 │   └── food_delivery_train.csv
 └── screenshots/
+    ├── foodpredict-overview.png
     └── foodpredict-dashboard.png
 ```
 
